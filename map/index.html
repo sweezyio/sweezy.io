@@ -6,6 +6,11 @@
     <meta name="robots" content="noindex, nofollow">
     <title>Travel Map</title>
     <link rel="stylesheet" href="https://unpkg.com/tachyons@4.12.0/css/tachyons.min.css">
+    <style>
+        .visited-list summary { list-style: none; }
+        .visited-list summary::-webkit-details-marker { display: none; }
+        .visited-list[open] .disclosure-arrow { transform: rotate(180deg); }
+    </style>
 </head>
 <body class="ma0 bg-black light-gray code">
     <main class="mw8 center pa3 pa4-m pa5-l tc">
@@ -13,10 +18,42 @@
         <p class="measure center lh-copy mb4">
             A map of the US states I've visited, marked in gray.
         </p>
-        <img src="map.svg" class="db w-100 h-auto center" width="959" height="593"
+        <img src="map.svg" class="db w-100 h-auto center" width="958" height="602"
              alt="Visited states: Alabama, California, Colorado, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Kentucky, Maryland, Minnesota, Missouri, Montana, New Jersey, New York, North Carolina, North Dakota, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Virginia, Washington, Wisconsin, and Wyoming. Also visited: the District of Columbia.">
-        <p class="measure center lh-copy mt4 mb0">
-            27 states visited, 23 left to visit.
+        <details class="visited-list mw6 center lh-copy mt4">
+            <summary class="db pointer">27 states visited, 23 left to visit. <span class="disclosure-arrow dib ml1" aria-hidden="true">▾</span></summary>
+            <ul class="list pl0 mt3 mb0 tc flex flex-wrap justify-center">
+                <li class="w-100 w-50-ns pv1">Alabama</li>
+                <li class="w-100 w-50-ns pv1">California</li>
+                <li class="w-100 w-50-ns pv1">Colorado</li>
+                <li class="w-100 w-50-ns pv1">Florida</li>
+                <li class="w-100 w-50-ns pv1">Georgia</li>
+                <li class="w-100 w-50-ns pv1">Idaho</li>
+                <li class="w-100 w-50-ns pv1">Illinois</li>
+                <li class="w-100 w-50-ns pv1">Indiana</li>
+                <li class="w-100 w-50-ns pv1">Iowa</li>
+                <li class="w-100 w-50-ns pv1">Kentucky</li>
+                <li class="w-100 w-50-ns pv1">Maryland</li>
+                <li class="w-100 w-50-ns pv1">Minnesota</li>
+                <li class="w-100 w-50-ns pv1">Missouri</li>
+                <li class="w-100 w-50-ns pv1">Montana</li>
+                <li class="w-100 w-50-ns pv1">New Jersey</li>
+                <li class="w-100 w-50-ns pv1">New York</li>
+                <li class="w-100 w-50-ns pv1">North Carolina</li>
+                <li class="w-100 w-50-ns pv1">North Dakota</li>
+                <li class="w-100 w-50-ns pv1">Ohio</li>
+                <li class="w-100 w-50-ns pv1">Pennsylvania</li>
+                <li class="w-100 w-50-ns pv1">South Carolina</li>
+                <li class="w-100 w-50-ns pv1">South Dakota</li>
+                <li class="w-100 w-50-ns pv1">Tennessee</li>
+                <li class="w-100 w-50-ns pv1">Virginia</li>
+                <li class="w-100 w-50-ns pv1">Washington</li>
+                <li class="w-100 w-50-ns pv1">Wisconsin</li>
+                <li class="w-100 w-50-ns pv1">Wyoming</li>
+            </ul>
+        </details>
+        <p class="f7 silver lh-copy mt3 mb0">
+            Map by Heitordp, updated by Jamesy0627144 and Szmenderowiecki. CC BY-SA 3.0. Colors modified.
         </p>
         <section class="mt5 pt4 bt b--white-20" aria-labelledby="world-heading">
             <h2 id="world-heading" class="f3 fw4 mt0 mb3">World Map</h2>
@@ -24,14 +61,25 @@
                 Countries I've visited, marked in gray.
             </p>
             <img src="world.svg" class="db w-100 h-auto center" width="1450" height="700"
-                 loading="lazy" alt="World map with only the United States marked as visited.">
-            <p class="measure center lh-copy mt4 mb0">1 country visited.</p>
+                 loading="lazy" alt="World map with the United States, the Netherlands, Belgium, Germany, Italy, France, and Vatican City marked as visited.">
+            <details class="visited-list mw6 center lh-copy mt4">
+                <summary class="db pointer">7 countries visited. <span class="disclosure-arrow dib ml1" aria-hidden="true">▾</span></summary>
+                <ul class="list pl0 mt3 mb0 lh-copy">
+                    <li class="pv1">Belgium</li>
+                    <li class="pv1">France</li>
+                    <li class="pv1">Germany</li>
+                    <li class="pv1">Italy</li>
+                    <li class="pv1">Netherlands</li>
+                    <li class="pv1">United States</li>
+                    <li class="pv1">Vatican City (Holy See)</li>
+                </ul>
+            </details>
             <p class="f7 silver lh-copy mt3 mb0">
                 Map by RedGolpe, updated by WikiPate. CC BY-SA 4.0. Colors modified.
             </p>
         </section>
         <p class="f6 silver lh-copy mt4 mb0">
-            Updated <time datetime="2026-09-20">20 September 2026</time>
+            Updated <time datetime="2026-12-01">1 December 2026</time>
         </p>
     </main>
 </body>
